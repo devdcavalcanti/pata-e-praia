@@ -87,7 +87,7 @@
   .topbar .btn{padding:.55rem 1.15rem;font-size:.98rem}
 
   /* ---------- o filme: frames das transições num canvas fixo ----------
-     Transições reais geradas no Kling com frame inicial/final entre
+     Transições com frame inicial/final entre
      as cenas (estúdio -> floresta -> balcão da loja -> caminha), fatiadas em
      frames WebP e desenhadas num canvas conforme a rolagem, nos dois
      sentidos. Canvas em vez de <video> buscando currentTime: busca
@@ -547,8 +547,8 @@
     return c + (d - c) * t;
   }
 
-  /* ---------- os frames das três transições (Kling) ----------
-     As três transições foram geradas no Kling (Higgsfield) com frame
+  /* ---------- os frames das três transições ----------
+     As três transições usam frame
      inicial/final entre as cenas: estúdio -> floresta -> balcão da
      loja -> caminha. Cada uma cobre um terço da rolagem total e foi
      fatiada em 48 frames WebP leves (8 por segundo). O tempo exibido persegue o
